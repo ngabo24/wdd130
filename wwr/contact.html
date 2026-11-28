@@ -4,11 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us| WDD 130 </title>
+    <title>Contact Us | White Water Rafting Company</title>
     <meta name="description" content="This page contain all information of our company and all the ways of how customer can reach to us">
     <meta name="author" content="NGABONZIZA Jean d'amour">
     <link href="styles/rafting.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 
 <body>
@@ -23,20 +22,20 @@
             </ul>
         </nav>
     </header>
-    <section class="company-info">
-        <h3 class="company-name">White Water Rafting Company</h3>
-        <address>
-            123 Main River Street<br>
-            Kolob, California<br>
-            +1 999 999 9999<br>
-            <a href="mailto:info@whitewater.com">info@whitewater.com</a>
-        </address>
-    </section>
-    <main>
+    <main class="contact-main">
+        <section class="company-info">
+            <h1 class="company-name">White Water Rafting Company</h1>
+            <address>
+                123 Main River Street<br>
+                Kolob, California<br>
+                +1 999 999 9999<br>
+                <a href="mailto:info@whitewater.com">info@whitewater.com</a>
+            </address>
+        </section>
         <!-- Map Section -->
         <div class="map-container">
             <!-- Using a generic Google Maps embed for demonstration -->
-            <iframe src="https://maps.google.com/maps?q=-1.916928,30.054810&z=14&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+            <iframe src="https://maps.google.com/maps?q=-1.916928,30.054810&z=14&output=embed" width="100%" height="100%" allowfullscreen="" loading="lazy">
             </iframe>
         </div>
 
@@ -57,9 +56,9 @@
                 <div class="form-group inline align-top">
                     <label>Message Purpose</label>
                     <div class="radio-group">
-                        <label><input type="radio" name="purpose" value="general"> General Inquiry</label>
-                        <label><input type="radio" name="purpose" value="reservation"> Reservation Question</label>
-                        <label><input type="radio" name="purpose" value="suggestion"> Website Suggestion</label>
+                        <label><input type="radio" id="purpose-general" name="purpose" value="general"> General Inquiry</label>
+                        <label><input type="radio" id="purpose-reservation" name="purpose" value="reservation"> Reservation Question</label>
+                        <label><input type="radio" id="purpose-suggestion" name="purpose" value="suggestion"> Website Suggestion</label>
                     </div>
                 </div>
 
@@ -70,7 +69,7 @@
 
                 <div class="form-group checkbox-group">
                     <label>
-                        <input type="checkbox" name="newsletter" checked>
+                        <input type="checkbox" id="newsletter" name="newsletter" checked>
                         Please Subscribe me to the monthly newsletter
                     </label>
                 </div>

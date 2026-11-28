@@ -175,11 +175,25 @@ figcaption {
     padding: .1rem;
 }
 
-.company-info + main {
+.contact-main {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1rem;
     align-items: start;
+}
+
+.company-info {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+.company-info .company-name {
+    position: static;
+    width: auto;
+    padding: 0;
+    opacity: 1;
+    background: transparent;
+    color: var(--primary-color);
 }
 
 .map-container {
@@ -191,15 +205,7 @@ figcaption {
     display: block;
     width: 100%;
     height: 100%;
-}
-
-.company-info {
-    text-align: center;
-}
-
-.company-info .company-name {
-    text-align: center;
-    top: ;
+    border: 0;
 }
 
 .employee-grid {
@@ -248,7 +254,7 @@ figcaption {
     cursor: pointer;
 }
 
-.form-container .form-container input:focus-visible,
+.form-container input:focus-visible,
 .form-container textarea:focus-visible {
     outline: 2px solid currentColor;
     outline-offset: 2px;
