@@ -1,0 +1,345 @@
+/* Reset & Base Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222222;
+    background-color: #ffffff;
+    max-width: 960px;
+    margin: 12px auto;
+    padding: 0 12px;
+    line-height: 1.4;
+}
+
+/* Header */
+.site-header {
+    background-color: #d9c8ff;
+    border: 1px solid #555555;
+    padding: 18px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo-box {
+    width: 115px;
+    height: 115px;
+    margin-left: 60px;
+    flex-shrink: 0;
+}
+
+.logo-box svg,
+.logo-box img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+/* Navigation Bar */
+.main-nav {
+    display: flex;
+    background-color: #ffffff;
+    border: 1px solid #555555;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-right: 25px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #222222;
+    padding: 8px 30px;
+    font-size: 0.95rem;
+    border-right: 1px solid #555555;
+    transition: background-color 0.2s ease;
+}
+
+.main-nav a:last-child {
+    border-right: none;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    background-color: #efefef;
+}
+
+/* Company Info Section */
+.company-info {
+    text-align: center;
+    margin: 22px 0 26px;
+}
+
+.company-info h1 {
+    font-size: 1.9rem;
+    font-weight: 400;
+    margin-bottom: 6px;
+}
+
+.company-info p {
+    font-weight: 700;
+    font-size: 1rem;
+    color: #333333;
+}
+
+.company-info a {
+    color: #333333;
+    text-decoration: none;
+}
+
+.company-info a:hover {
+    text-decoration: underline;
+}
+
+/* Main Contact Section (Map + Form) */
+.contact-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: start;
+    margin-bottom: 32px;
+}
+
+.map-container {
+    width: 100%;
+}
+
+.map-svg,
+.map-container iframe {
+    width: 100%;
+    height: 360px;
+    display: block;
+    border: none;
+}
+
+/* Contact Form */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    align-items: center;
+    gap: 12px;
+}
+
+.purpose-row {
+    align-items: center;
+    margin-top: 4px;
+}
+
+.form-row label,
+.field-label,
+.form-stack label {
+    font-size: 0.95rem;
+    color: #222222;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 9px 10px;
+    border: 1px solid #555555;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: #222222;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #b0b0b0;
+}
+
+.radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+.radio-option input[type="radio"] {
+    accent-color: #333333;
+    width: 16px;
+    height: 16px;
+}
+
+.form-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 4px;
+}
+
+.checkbox-row {
+    margin-top: 2px;
+}
+
+.checkbox-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.checkbox-option input[type="checkbox"] {
+    accent-color: #333333;
+    width: 15px;
+    height: 15px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #ebebeb;
+    border: 1px solid #555555;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    color: #222222;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+    background-color: #dcdcdc;
+}
+
+/* Employee Profile Section */
+.team-section {
+    background-color: #f3f3f3;
+    border: 1px solid #555555;
+    padding: 16px 24px 24px;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.team-section h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    justify-items: center;
+}
+
+.employee-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.employee-img {
+    width: 120px;
+    height: 90px;
+}
+
+.employee-img svg,
+.employee-img img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.employee-card figcaption {
+    font-size: 0.85rem;
+    color: #222222;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #d9c8ff;
+    border: 1px solid #555555;
+    padding: 14px 24px;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+}
+
+.footer-text {
+    grid-column: 2;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.social-links {
+    grid-column: 3;
+    justify-self: end;
+    display: flex;
+    gap: 12px;
+}
+
+.social-links a {
+    display: block;
+    width: 36px;
+    height: 36px;
+}
+
+.social-links svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+/* Responsive Adjustments for Smaller Screens */
+@media (max-width: 768px) {
+    .site-header {
+        flex-direction: column;
+        padding: 16px;
+    }
+
+    .logo-box {
+        margin-left: 0;
+    }
+
+    .main-nav {
+        margin-right: 0;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .main-nav a {
+        padding: 8px 16px;
+    }
+
+    .contact-section {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .site-footer {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        justify-items: center;
+    }
+
+    .footer-text,
+    .social-links {
+        grid-column: 1;
+        justify-self: center;
+    }
+}

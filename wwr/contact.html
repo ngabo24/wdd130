@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us| WDD 130 </title>
+    <meta name="description" content="This page contain all information of our company and all the ways of how customer can reach to us">
+    <meta name="author" content="NGABONZIZA Jean d'amour">
+    <link href="styles/rafting.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.jpg" alt="Website Logo" />
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html" class="active">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="company-info">
+        <h3 class="company-name">White Water Rafting Company</h3>
+        <address>
+            123 Main River Street<br>
+            Kolob, California<br>
+            +1 999 999 9999<br>
+            <a href="mailto:info@whitewater.com">info@whitewater.com</a>
+        </address>
+    </section>
+    <main>
+        <!-- Map Section -->
+        <div class="map-container">
+            <!-- Using a generic Google Maps embed for demonstration -->
+            <iframe src="https://maps.google.com/maps?q=-1.916928,30.054810&z=14&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+        </div>
+
+        <!-- Contact Form Section -->
+        <div class="form-container">
+            <form action="#" method="POST">
+
+                <div class="form-group inline">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Placeholder">
+                </div>
+
+                <div class="form-group inline">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Placeholder">
+                </div>
+
+                <div class="form-group inline align-top">
+                    <label>Message Purpose</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="purpose" value="general"> General Inquiry</label>
+                        <label><input type="radio" name="purpose" value="reservation"> Reservation Question</label>
+                        <label><input type="radio" name="purpose" value="suggestion"> Website Suggestion</label>
+                    </div>
+                </div>
+
+                <div class="form-group inline align-top">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Type here..."></textarea>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label>
+                        <input type="checkbox" name="newsletter" checked>
+                        Please Subscribe me to the monthly newsletter
+                    </label>
+                </div>
+
+                <div class="form-group">
+                    <button type="submit" class="submit-btn">Get in Touch!</button>
+                </div>
+            </form>
+        </div>
+
+    </main>
+    <!-- Employee Section -->
+    <section class="employees-section">
+        <h2>We Are Here to Serve You</h2>
+        <div class="employee-grid">
+
+            <!-- Employee 1 -->
+            <figure class="employee-card">
+                <img src="images/alice.jpeg" alt="alice CEO" />
+                <figcaption>Alice Ingabire <span>Chief Executive Office</span></figcaption>
+            </figure>
+
+            <!-- Employee 2 -->
+            <figure>
+                <img src="images/paul.jpeg" alt="paul chief operation Manager">
+                <figcaption>Paul Mazimpaka <span>Chief Operation Manager</span></figcaption>
+            </figure>
+
+            <!-- Employee 3 -->
+            <figure>
+                <img src="images/claire.jpeg" alt="claire Chief Human Resource">
+                <figcaption>Claire Umuhire <span>Chief Human Resource</span></figcaption>
+            </figure>
+
+        </div>
+    </section>
+    <footer>
+        <p>&copy;2026 &#10070; Rafting inc &#10070; Ngabonziza jean d'amour, Kigali, Rwanda</p>
+        <nav class="socialmedia">
+            <a href="https://facebook.com">
+                <img src="images/facebook.svg" alt="Facebook">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="images/linkedin.svg" alt="LinkedIn">
+            </a>
+            <a href="https://instagram.com">
+                <img src="images/instagram.svg" alt="Instagram">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>
