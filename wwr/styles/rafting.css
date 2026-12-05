@@ -297,20 +297,25 @@ figcaption {
 }
 
 /* ===== Shared button ===== */
-.btn {
-    display: inline-block;
+.btn,
+.btn-sand {
     background-color: var(--secondary-color);
     color: var(--accent1-color);
-    padding: 0.75rem 1.5rem;
     border: none;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
     border-radius: 0.3rem;
     font: inherit;
-    text-decoration: none;
-    cursor: pointer;
 }
 
 .btn:hover,
-.btn:focus-visible {
+.btn:focus-visible,
+.btn-sand:hover {
     background-color: var(--accent2-color);
 }
 
@@ -337,48 +342,6 @@ main.wide > section {
     padding: 8px;
 }
 
-.cta-banner .btn {
-    background-color: var(--secondary-color);
-    color: var(--accent1-color);
-}
-
-/* Trips */
-.trip {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1.5rem;
-    align-items: center;
-    margin-bottom: 1.5rem;
-    padding: 1rem;
-    border: 1px solid var(--accent2-color);
-    border-radius: 0.4rem;
-    background-color: #fff;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
-}
-
-.trip:nth-of-type(even) img {
-    order: 2;
-}
-
-.trip img {
-    display: block;
-    width: 100%;
-    height: 240px;
-    object-fit: cover;
-    border: 8px solid var(--secondary-color);
-    border-radius: 0.4rem;
-}
-
-.trip h3 {
-    color: var(--accent1-color);
-    font-family: var(--heading-font);
-    margin-bottom: 0.4rem;
-}
-
-.trip ul {
-    margin: 0.5rem 0 0 1.2rem;
-}
-
 .trip-card-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -387,12 +350,11 @@ main.wide > section {
 }
 
 .trip-card-grid figure {
-    display: flex;
-    flex-direction: column;
     width: auto;
 }
 
 .trip-card-grid img {
+    display: block;
     height: 160px;
     object-fit: cover;
 }
@@ -443,13 +405,6 @@ tbody tr:nth-child(even) {
         justify-items: center;
     }
 
-    .trip {
-        grid-template-columns: 1fr;
-    }
-
-    .trip:nth-of-type(even) img {
-        order: 0;
-    }
 }
 
 .btn-sand {
@@ -457,19 +412,14 @@ tbody tr:nth-child(even) {
     align-items: center;
     justify-content: center;
     padding: 0.65rem 1.75rem;
-    background-color: var(--secondary-color);
-    color: var(--accent1-color);
     font-size: 0.95rem;
     font-weight: 600;
-    border: none;
     border-radius: 4px;
-    cursor: pointer;
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
     transition: background-color 0.15s ease, transform 0.15s ease;
 }
 
 .btn-sand:hover {
-    background-color: var(--accent2-color);
     transform: translateY(-2px);
 }
 
