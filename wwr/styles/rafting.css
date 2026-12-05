@@ -303,7 +303,8 @@ main.wide {
     width: 100%;
 }
 
-main.wide > section {
+main.wide > section,
+main.wide > .block {
     width: 840px;
     max-width: 100%;
     margin: 16px auto;
@@ -496,4 +497,17 @@ tbody tr:nth-child(even) {
     .trip:nth-of-type(even) img {
         order: 0;
     }
+}
+
+/* Hero article (home) */
+.hero-wide article {
+    bottom: 24px;
+    left: 24px;
+    max-width: 320px;
+    padding: 12px;
+}
+
+.hero-wide article p {
+    margin: 0 0 12px;
+    padding: 0;
 }
