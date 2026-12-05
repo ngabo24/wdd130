@@ -1,0 +1,499 @@
+:root {
+    --primary-color: #055a05;
+    /* forest green */
+    --secondary-color: #f4a261;
+    /* warm sand */
+    --accent1-color: #264653;
+    /* dark slate blue */
+    --accent2-color: #e9c46a;
+    /* light golden yellow */
+    --heading-font: "Times New Roman", "Georgia", serif;
+    --body-font: Arial, Helvetica, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--body-font);
+    color: var(--accent1-color);
+    width: 100%;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 120px 1fr 1fr;
+    align-items: center;
+    max-width: 1000px;
+    margin: 1rem auto;
+}
+
+main,
+footer {
+    width: 840px;
+    margin: 0 auto;
+}
+
+h1,
+h2 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 1rem;
+}
+
+header nav ul {
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0;
+    justify-content: space-around;
+    align-items: center;
+}
+
+header nav a {
+    display: block;
+    color: navy;
+    text-decoration: none;
+    font-size: 1.2rem;
+    padding: 0.5rem;
+}
+
+p,
+section {
+    margin: 16px;
+    padding: 8px;
+}
+
+.history_content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 4px;
+}
+
+.history_content article {
+    width: 250px;
+    padding: 2px;
+}
+
+.history_content img {
+    width: 250px;
+    height: 250px;
+    margin-top: 50px;
+}
+
+header nav a.active {
+    color: var(--secondary-color);
+}
+
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.socialmedia a {
+    text-decoration: none;
+}
+
+.socialmedia img {
+    width: 30px;
+}
+
+.hero {
+    position: relative;
+}
+
+.hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hero article {
+    position: absolute;
+    bottom: 10px;
+    color: var(--accent2-color);
+    background-color: var(--accent1-color);
+}
+
+.hero h1 {
+    position: absolute;
+    top: 20px;
+    width: 100%;
+    padding: 16px;
+    text-align: center;
+    opacity: 0.7;
+    background-color: var(--accent1-color);
+    color: #fff;
+}
+
+.hero article img {
+    float: right;
+    width: 125px;
+    margin-top: 10px;
+}
+
+h2 {
+    background-color: var(--accent1-color);
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+figure {
+    width: 140px;
+    padding: 0.5rem;
+    position: relative;
+}
+
+figure img {
+    width: 120px;
+    height: auto;
+}
+
+figcaption {
+    position: relative;
+    bottom: .4rem;
+    padding: .1rem;
+}
+
+.contact-main {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    align-items: start;
+}
+
+.company-info {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+.company-info .company-name {
+    position: static;
+    width: auto;
+    padding: 0;
+    opacity: 1;
+    background: transparent;
+    color: var(--primary-color);
+}
+
+.map-container {
+    aspect-ratio: 1.17 / 1;
+    overflow: hidden;
+}
+
+.map-container iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.employee-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    justify-items: center;
+}
+
+.form-container {
+    padding: 1rem;
+    border: 1px solid currentColor;
+    border-radius: 0.4rem;
+}
+
+.form-container form {
+    display: grid;
+    gap: 0.75rem;
+}
+
+.form-container .form-group {
+    display: grid;
+    gap: 0.35rem;
+    margin: 0;
+}
+
+.form-container input:not([type="checkbox"]):not([type="radio"]),
+.form-container textarea {
+    width: 100%;
+    padding: 0.55rem;
+    border: 1px solid currentColor;
+    border-radius: 0.25rem;
+    font: inherit;
+}
+
+.form-container textarea {
+    min-height: 7rem;
+    resize: vertical;
+}
+
+.form-container button {
+    padding: 20px;
+    font-weight: 200;
+    background-color: #055a05;
+    color: #fff;
+    font-size: medium;
+    cursor: pointer;
+}
+
+.form-container input:focus-visible,
+.form-container textarea:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+/* ===== Contact page fixes ===== */
+.employees-section {
+    width: 840px;
+    margin: 0 auto;
+}
+
+.employees-section figcaption span {
+    display: block;
+    font-size: 0.85rem;
+}
+
+.form-container fieldset {
+    border: none;
+    gap: 0.35rem;
+}
+
+.form-container legend {
+    margin-bottom: 0.35rem;
+}
+
+/* ===== Shared button ===== */
+.btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 0.3rem;
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn:hover,
+.btn:focus-visible {
+    background-color: var(--accent1-color);
+}
+
+/* ===== Home & Trips: wide layout ===== */
+main.wide {
+    width: 100%;
+}
+
+main.wide > section {
+    width: 840px;
+    max-width: 100%;
+    margin: 16px auto;
+}
+
+.hero.hero-wide img {
+    height: 480px;
+    object-fit: cover;
+}
+
+.hero-cta {
+    position: absolute;
+    bottom: 24px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: #fff;
+}
+
+.hero-cta p {
+    display: inline-block;
+    margin: 0 0 12px;
+    padding: 8px 16px;
+    background-color: var(--accent1-color);
+}
+
+/* Home */
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.intro-grid img,
+.offer-card img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+.intro-grid img {
+    height: 260px;
+}
+
+.offer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.offer-card {
+    border: 2px solid var(--accent2-color);
+    border-radius: 0.4rem;
+    overflow: hidden;
+}
+
+.offer-card img {
+    height: 170px;
+}
+
+.offer-card h3,
+.offer-card p {
+    margin: 0.5rem 1rem;
+    padding: 0;
+}
+
+.offer-card h3 {
+    color: var(--primary-color);
+    font-family: var(--heading-font);
+}
+
+.cta-banner {
+    background-color: var(--accent1-color);
+    color: #fff;
+    text-align: center;
+    border-radius: 0.4rem;
+}
+
+.cta-banner h2 {
+    background: transparent;
+    padding: 8px;
+}
+
+.cta-banner .btn {
+    background-color: var(--secondary-color);
+    color: var(--accent1-color);
+}
+
+.newsletter form {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 1rem;
+    align-items: end;
+}
+
+.newsletter label {
+    display: block;
+    margin-bottom: 0.3rem;
+}
+
+.newsletter input {
+    width: 100%;
+    padding: 0.55rem;
+    border: 1px solid currentColor;
+    border-radius: 0.25rem;
+    font: inherit;
+}
+
+/* Trips */
+.trip {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.trip:nth-of-type(even) img {
+    order: 2;
+}
+
+.trip img {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 0.4rem;
+}
+
+.trip h3 {
+    color: var(--primary-color);
+    font-family: var(--heading-font);
+    margin-bottom: 0.4rem;
+}
+
+.trip ul {
+    margin: 0.5rem 0 0 1.2rem;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    font-family: var(--heading-font);
+    font-size: 1.4rem;
+    color: var(--primary-color);
+    text-align: left;
+    padding-bottom: 0.5rem;
+}
+
+th,
+td {
+    padding: 0.6rem 0.8rem;
+    text-align: left;
+    border-bottom: 1px solid var(--accent2-color);
+}
+
+thead th {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f7f1df;
+}
+
+@media (max-width: 880px) {
+    main,
+    footer,
+    .employees-section {
+        width: 100%;
+    }
+    header {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+    .intro-grid,
+    .offer-grid,
+    .trip,
+    .newsletter form {
+        grid-template-columns: 1fr;
+    }
+    .trip:nth-of-type(even) img {
+        order: 0;
+    }
+}
